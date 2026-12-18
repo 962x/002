@@ -1,0 +1,58 @@
+/* 全局样式：页面垂直水平居中，背景浅色 */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f5f7fa;
+    font-family: "Microsoft Yahei", sans-serif;
+}
+
+/* 名片卡片主体 */
+.card {
+    width: 320px;
+    padding: 30px 20px;
+    background-color: #ffffff;
+    border-radius: 12px; /* 要求12px圆角 */
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08); /* 柔和阴影 */
+    text-align: center;
+    /* 过渡动画，用于hover上浮 */
+    transition: transform 0.3s ease;
+}
+
+/* 鼠标悬浮轻微上浮 */
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* 圆形头像 */
+.avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: #6495ed;
+    margin: 0 auto 16px;
+}
+
+/* 姓名样式 */
+.name {
+    font-size: 24px;
+    color: #222;
+    margin: 0 0 8px;
+}
+
+/* 职位 */
+.position {
+    font-size: 16px;
+    color: #666;
+    margin: 0 0 12px;
+}
+
+/* 联系方式 */
+.contact {
+    font-size: 14px;
+    color: #888;
+    margin: 0;
+}
